@@ -1,0 +1,132 @@
+
+.footer {
+  align-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border-radius: 10px;
+  
+
+
+}
+.logo{
+  height: 25vh;
+}
+.socials_copyright{
+  width: 30vw;
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 5em;
+}
+
+.footer__social {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px;
+  width: 100%;
+}
+
+.footer__social a {
+  color: #a0aec0;
+  font-size: 2.5rem;
+  margin: 0 1rem;
+}
+
+.footer__social a:hover{
+  cursor: pointer;
+  color: #10b983;
+  text-shadow: 4px 4px 6px rgba(100, 103, 103, 0.1);
+  border-bottom: 2px solid #10b983;
+  transition: 0.3 ease-in;
+}
+
+.footer__links {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.8rem;
+ 
+  width: 30vw;
+}
+
+.footer__links a {
+  color: #a0aec0;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-size: 1.5rem;
+}
+
+.footer__links a:hover {
+  text-decoration: underline;
+}
+.footer__copyright {
+  font-size: 1.3rem;
+  color: #a0aec0;
+}
+
+
+.allaboutFunds{
+
+  width: 18vw;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.fbuttons{
+  width: 13vw;
+  height: 5vh;
+  background-color: transparent;
+   text-align: left;
+  border: none;
+	color: #e2e8f0;
+  font-family: "Noto Serif", "Noticia Text", Georgia, "Times New Roman", serif;
+  font-size: 1em;
+	overflow: hidden;
+  margin-left: 15px;
+}
+
+.fbuttons:hover{
+  cursor: pointer;
+  color: #10b983;
+  text-shadow: 4px 4px 6px rgba(100, 103, 103, 0.1);
+  border-bottom: 2px solid #10b983;
+  transition: 0.3 ease-in;
+  /* box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.5); */
+
+
+}
+#guide{
+  margin-right: 1em;
+}
+
+.Important_Links{
+  /* border: 2px solid orchid; */
+
+  width: 16vw;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.links_container{
+  display: flex;
+  width: 65vw;
+  padding: 5px;
+
+}
+.contact{
+  color: #e2e8f0;
+  font-family: "Noto Serif", "Noticia Text", Georgia, "Times New Roman", serif;
+  font-size: 1.3em;
+}
